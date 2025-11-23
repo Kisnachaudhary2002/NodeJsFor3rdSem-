@@ -21,16 +21,22 @@
 
 
 
-    console.log("printed: A");
+//     console.log("printed: A");
 
-setTimeout(()=>{
-    console.log("printed: B");
-},0)
+// setTimeout(()=>{
+//     console.log("printed: B");
+// },0)
 
-setTimeout(()=>{
-    console.log("printed: c");
-})
+// setTimeout(()=>{
+//     console.log("printed: c");
+// })
 
-setTimeout(()=>{
-    console.log("printed: D");
-},50)
+// setTimeout(()=>{
+//     console.log("printed: D");
+// },50)
+
+
+function bijay(a,b){
+    console.log(a,b);
+}
+bijay("Bijay","c");
