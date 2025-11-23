@@ -1,11 +1,5 @@
-<<<<<<< HEAD
-console.log("Jpt"); 
-console.log("Jpt1");
- console.log("Jpt2");
-=======
-console.log("I Have Done At Last Finally");
-console.log("do what");
-console.log("do new");
-console.log("do a new thing");
-console.log("do a new and  thing");
->>>>>>> b96eadc607610b011040570d1b2abbe900cc94e0
+console.log("Hero");
+setTimeout(() => {
+    console.log("This Is Printed After 5 Seconds");
+},5000);
+console.log("This Is Printed Before The First Code.")
